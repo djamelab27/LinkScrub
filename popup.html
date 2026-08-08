@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LinkScrub</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" role="img">
+            <path d="M12.8 19.2 19.2 12.8" />
+            <path d="m10.6 22.7-1.1 1.1a5 5 0 0 1-7.1-7.1l4.2-4.2a5 5 0 0 1 7.1 0" />
+            <path d="m21.4 9.3 1.1-1.1a5 5 0 0 1 7.1 7.1l-4.2 4.2a5 5 0 0 1-7.1 0" />
+          </svg>
+        </div>
+        <div>
+          <h1>LinkScrub</h1>
+          <p>Keep the link. Lose the trackers.</p>
+        </div>
+        <span class="privacy-badge">Local only</span>
+      </header>
+
+      <section class="result-card" aria-live="polite">
+        <div class="result-heading">
+          <span id="result-label">Checking this link…</span>
+          <span id="removed-count"></span>
+        </div>
+        <p id="clean-url" class="url-preview">Loading…</p>
+        <div id="removed-list" class="removed-list" hidden></div>
+      </section>
+
+      <button id="copy-button" type="button" disabled>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="8" y="8" width="11" height="11" rx="2" />
+          <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" />
+        </svg>
+        <span>Copy clean link</span>
+      </button>
+
+      <p id="status" class="status" role="status"></p>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
